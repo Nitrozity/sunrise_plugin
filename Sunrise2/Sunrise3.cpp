@@ -294,6 +294,8 @@ VOID SetupHaloPatches() {
 				*((DWORD*)(0x821B0E00)) = 0x48000014;
 				*((DWORD*)(0x821B10EC)) = 0x60000000;
 
+				SetupRacetracks_HALO3_RETAIL_TU2();
+
 				XNotify(L"Halo Sunrise Initialized!");
 				break;
 			}
@@ -608,6 +610,12 @@ VOID SetupHaloPatches() {
 			}
 			}
 		}
+	}
+	else if (TitleID == Halo3 && PLDR_Xex->TimeDateStamp == 0x48C1FB10)
+	{
+		// Halo 3 relaunches itself after the cache is cleared; that copy is the one
+		// you play, so it needs the racetracks patches too.
+		SetupRacetracks_HALO3_RETAIL_TU2();
 	}
 }
 

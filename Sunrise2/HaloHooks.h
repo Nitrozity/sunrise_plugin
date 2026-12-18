@@ -4,3 +4,4 @@
 VOID SetupHalo3EventsHook(DWORD eventGenerateAddress);
 VOID SetupHaloReachEventsHook(DWORD eventGenerateAddress);
 VOID SetupRSAVerificationHook(DWORD functionAddress);
+VOID SetupRacetracks_HALO3_RETAIL_TU2();
